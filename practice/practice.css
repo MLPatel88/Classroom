@@ -1,0 +1,63 @@
+*{
+    margin:0;
+    padding:0;
+
+}
+header{
+    background-color:black;
+    height: 60px;
+border:3px rgb(255, 206, 47) solid
+}
+a{
+    margin-right: 230px;
+    text-decoration: none;
+    color: white;
+}
+button{
+    background-color: greenyellow;
+    
+}
+#king{
+    font-size: 20px;
+color: chartreuse;
+}
+footer{
+    background-color: black;
+    text-align: center;
+    color:white;
+    height: 60px;
+}
+
+.boss{
+    height:100px;
+    width:100px;
+    border: 2px black solid;
+    display:inline-block;
+}
+#one{
+    background-color:rgba(255,0,0,0.5)
+}
+#two{
+    background-color:rgba(0,0,255,0.5)
+}
+#tree{
+    background-color:rgba(0,255,0,0.5)
+}
+#content{
+    height: 500px;
+}
+header{
+    display: flex;
+    justify-content:space-evenly ;
+    align-items: center;
+}
+button{
+    margin-right: 110px;
+
+}
+input{
+    border-radius: 10px;
+    font-size:15px;
+    height: 25px;
+    width: 250px;
+}
